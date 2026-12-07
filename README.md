@@ -33,7 +33,6 @@ AI and Machine Learning student exploring intelligent systems, cloud infrastruct
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=SATISHMANEDDY&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
-<img src="https://streak-stats.demolab.com?user=SATISHMANEDDY&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
 </div>
 
 <div align="center">
